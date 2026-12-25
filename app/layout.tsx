@@ -16,6 +16,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <script src="https://rybbit.alexcretu.com/api/script.js?siteId=bfb1eed7ff79" defer />
+      </head>
       <body style={{fontFamily:"Inter, sans-serif"}}>{children}</body>
     </html>
   );
